@@ -1,4 +1,4 @@
-![logo](https://github.com/kholiskamal/bg-css/blob/main/asset/UIUX%20%26%20FRONTEND2.png)
+![logo](public/images/Black Minimalist Clean Corporate Staff Profile New LinkedIn Banner (1).png)
 <p align="center"><img src="https://i.imgur.com/A6bWGFl.gif"/>
 
 
